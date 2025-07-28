@@ -12,7 +12,7 @@ def main():
     app_version = os.getenv("APP_VERSION", "1.0.0")
     
     print("=" * 50)
-    print("🐍 Hello World from Python!")
+    print("🐍 Hello World from Python!VARUN ")
     print(f"⏰ Current time: {current_time}")
     print(f"📦 App version: {app_version}")
     print(f"🖥️  Running on: {os.getenv('HOSTNAME', 'local machine')}")
