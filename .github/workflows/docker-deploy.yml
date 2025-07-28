@@ -3,9 +3,9 @@ name: Build and Deploy Docker Image
 # Trigger the workflow on push to main branch
 on:
   push:
-    branches: [ main ]
+    branches: [ main, new-branch ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, new-branch ]
 
 # Environment variables available to all jobs
 env:
