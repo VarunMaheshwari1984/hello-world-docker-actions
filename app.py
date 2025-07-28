@@ -23,7 +23,7 @@ def main():
     result = sum(numbers)
     print(f"🧮 Sum of {numbers} = {result}")
     
-    print("✅ Application completed successfully!")
+    print("✅ Application completed successfully! VARUN")
 
 if __name__ == "__main__":
     main()
